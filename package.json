@@ -1,0 +1,13 @@
+{
+  "name": "tekton-github-canary",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Authorized Tekton CI/CD canary for webhook impact validation.",
+  "scripts": {
+    "postinstall": "node canary.js",
+    "build": "node canary.js",
+    "test": "node canary.js"
+  },
+  "license": "UNLICENSED"
+}
+

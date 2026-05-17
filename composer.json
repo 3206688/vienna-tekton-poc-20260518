@@ -1,0 +1,15 @@
+{
+  "name": "codex-authorized/tekton-canary",
+  "description": "Authorized Tekton CI/CD canary for webhook impact validation.",
+  "type": "project",
+  "scripts": {
+    "post-install-cmd": [
+      "@php canary.php"
+    ],
+    "post-update-cmd": [
+      "@php canary.php"
+    ]
+  },
+  "require": {}
+}
+
