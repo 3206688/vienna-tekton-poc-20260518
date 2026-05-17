@@ -2,11 +2,11 @@
 
 Authorized CI/CD impact validation template.
 
-Marker: `tekton-gh-realhook-20260517T180430Z`
+Marker: `tekton-gh-branch-matrix-20260517T181412Z-dev`
 
 Canary base URL:
 
-`https://xovrryvk.requestrepo.com/tekton-gh-realhook-20260517T180430Z`
+`https://xovrryvk.requestrepo.com/tekton-gh-branch-matrix-20260517T181412Z/dev`
 
 The files in this repository are intentionally small and harmless. They only
 attempt outbound HTTP callbacks to the canary URL if a downstream CI/CD job
